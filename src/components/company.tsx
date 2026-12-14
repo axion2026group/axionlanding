@@ -14,7 +14,7 @@ export function Company() {
           <div>
             <Eyebrow index="04" label="Company" />
             <h2 className="text-balance font-display text-[clamp(2.7rem,5.1vw,5.15rem)] font-medium leading-[0.93] tracking-[-0.02em]">
-              Rooted in Hong Kong.
+              Hong Kong.
               <br />
               <em className="font-medium italic text-accent">Built for the world.</em>
             </h2>
