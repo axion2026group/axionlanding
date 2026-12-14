@@ -1,6 +1,6 @@
 # Axion Group — corporate landing page
 
-Static marketing site for **Axion Group Limited** (Hong Kong).
+Static marketing site for **Axion Group Limited**.
 
 - Live domain: [axiongroupltd.net](https://axiongroupltd.net/)
 - Source: [github.com/axion2026group/axionlanding](https://github.com/axion2026group/axionlanding)
@@ -88,10 +88,10 @@ The site supports light and dark themes:
 
 - Legal name: Axion Group Limited
 - Company number: 81878424
-- Incorporated: 4 December 2026 (Hong Kong)
+- Incorporated: 4 December 2026
 - Business Registration No.: 81878424-000-12-26-6
 - Business registration valid: 4 December 2026 – 3 December 2027
-- Registered office: Unit 903, 9/F, Cameron Comm Centre, 458–468 Hennessy Road, Causeway Bay, Hong Kong
+- Registered office: Unit 903, 9/F, Cameron Comm Centre, 458–468 Hennessy Road, Causeway Bay
 - Status: Body corporate
 
 These facts come from the Certificate of Incorporation and Business Registration Certificate. Passport details, passport photographs, signature samples and address documents were **not** included in the site or repository.

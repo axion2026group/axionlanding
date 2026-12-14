@@ -82,7 +82,7 @@ export function MobileNav() {
                 </a>
               </DialogPrimitive.Close>
               <p className="font-mono text-[0.62rem] uppercase tracking-[0.16em] text-paper/55">
-                Hong Kong · Est. 2026
+                AXION · EST. 2026
               </p>
             </div>
           </div>

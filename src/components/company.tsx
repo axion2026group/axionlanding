@@ -14,14 +14,13 @@ export function Company() {
           <div>
             <Eyebrow index="04" label="Company" />
             <h2 className="text-balance font-display text-[clamp(2.7rem,5.1vw,5.15rem)] font-medium leading-[0.93] tracking-[-0.02em]">
-              Hong Kong.
+              A clear record.
               <br />
               <em className="font-medium italic text-accent">Built for the world.</em>
             </h2>
             <p className="mt-7 max-w-[46ch] text-[clamp(1rem,1.13vw,1.08rem)] leading-[1.72] text-foreground/75">
               Axion Group Limited is a limited company incorporated under the Companies Ordinance
-              (Chapter 622) of the Laws of Hong Kong. Our registered office is in Causeway Bay,
-              Hong Kong.
+              (Chapter 622). Our registered office is in Causeway Bay.
             </p>
             <p className="mt-[18px] max-w-[49ch] text-[0.79rem] leading-[1.68] text-muted">
               Company details below are shown as recorded in our Certificate of Incorporation and
@@ -75,7 +74,7 @@ export function Company() {
               </h3>
               <span className="inline-flex flex-none items-center gap-1.5 rounded-full border border-lime/30 px-2.5 py-1.5 font-mono text-[0.57rem] uppercase leading-[1.2] tracking-[0.08em] text-lime">
                 <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-lime" />
-                Hong Kong
+                Est. 2026
               </span>
             </div>
 
@@ -106,7 +105,7 @@ export function Company() {
 
             <div className="relative z-[1] mt-6 flex flex-wrap justify-between gap-x-5 gap-y-2 border-t border-paper/15 pt-[18px] font-mono text-[0.54rem] uppercase leading-[1.6] tracking-[0.11em] text-paper/55">
               <span>Axion Group Limited</span>
-              <span>Hong Kong · 2026</span>
+              <span>Est. 2026</span>
             </div>
           </aside>
         </div>

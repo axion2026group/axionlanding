@@ -518,7 +518,7 @@ body {
 }
 
 .footer-wordmark {
-  margin: clamp(20px, 3.5vw, 36px) 0 -0.09em;
+  margin: clamp(20px, 3.5vw, 36px) 0 clamp(10px, 2vw, 24px);
   color: transparent;
   font-family: var(--font-cormorant), Georgia, serif;
   font-size: clamp(6rem, 24vw, 21rem);

@@ -27,7 +27,7 @@ export function About() {
 
           <div className="lg:pt-12">
             <p className="max-w-[48ch] text-[clamp(1.08rem,1.35vw,1.2rem)] leading-[1.65] text-paper">
-              Axion Group Limited was incorporated in Hong Kong in December 2026. We are building
+              Axion Group Limited was incorporated in December 2026. We are building
               an AI company for the long term—curious like a startup, disciplined like an
               enterprise partner.
             </p>

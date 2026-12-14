@@ -57,7 +57,7 @@ const plexMono = localFont({
 
 const title = "Axion Group Limited — Applied AI, made practical";
 const description =
-  "Axion Group Limited is an AI company in Hong Kong helping ambitious teams turn artificial intelligence into practical strategy, automation, data systems and products.";
+  "Axion Group Limited is an AI company helping ambitious teams turn artificial intelligence into practical strategy, automation, data systems and products.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
@@ -84,7 +84,7 @@ export const metadata: Metadata = {
     siteName: SITE.name,
     title: "Axion Group Limited — Intelligence, made practical",
     description:
-      "A new AI company in Hong Kong. We turn artificial intelligence into practical strategy, automation, data systems and products.",
+      "A new AI company. We turn artificial intelligence into practical strategy, automation, data systems and products.",
     url: "/",
     locale: "en_US",
     images: [
@@ -100,7 +100,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Axion Group Limited — Intelligence, made practical",
     description:
-      "A new AI company in Hong Kong. We turn artificial intelligence into practical strategy, automation, data systems and products.",
+      "A new AI company. We turn artificial intelligence into practical strategy, automation, data systems and products.",
     images: [
       {
         url: "/assets/img/og-image.jpg",
@@ -136,12 +136,12 @@ const organizationSchema = {
   identifier: [
     {
       "@type": "PropertyValue",
-      propertyID: "Hong Kong Company Number",
+        propertyID: "Company Number",
       value: "81878424",
     },
     {
       "@type": "PropertyValue",
-      propertyID: "Hong Kong Business Registration Number",
+        propertyID: "Business Registration Number",
       value: "81878424-000-12-26-6",
     },
   ],

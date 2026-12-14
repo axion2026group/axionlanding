@@ -12,7 +12,7 @@ export function SiteFooter() {
         <div className="flex flex-col gap-6 border-b border-paper/15 pb-[clamp(34px,4vw,54px)] lg:flex-row lg:items-start lg:justify-between">
           <Brand variant="footer" />
           <p className="max-w-[30ch] text-left font-display text-[clamp(1.45rem,2.2vw,2.05rem)] font-medium leading-[1.14] tracking-[-0.01em] text-balance text-paper/85 lg:text-right">
-            Applied AI, made in Hong Kong. Built for what is next.
+            Applied AI, built for what is next.
           </p>
         </div>
 
@@ -83,18 +83,21 @@ export function SiteFooter() {
           </div>
         </div>
 
-        <div className="flex flex-wrap justify-between gap-x-7 gap-y-2.5 border-t border-paper/10 py-[18px] font-mono text-[0.58rem] leading-[1.7] tracking-[0.025em] text-paper/60">
-          <span>© 2026 Axion Group Limited. All rights reserved.</span>
-          <span>Hong Kong · Company No. 81878424</span>
-          <Link href="/#top" prefetch={false} className="transition-colors hover:text-lime">
-            Back to top <span aria-hidden="true">↑</span>
-          </Link>
-        </div>
       </Container>
 
       <div className="footer-wordmark" aria-hidden="true">
         AXION
       </div>
+
+      <Container>
+        <div className="flex flex-wrap justify-between gap-x-7 gap-y-2.5 border-t border-paper/10 py-[18px] font-mono text-[0.58rem] leading-[1.7] tracking-[0.025em] text-paper/60">
+          <span>© 2026 Axion Group Limited. All rights reserved.</span>
+          <span>Hong Kong SAR · Company No. 81878424</span>
+          <Link href="/#top" prefetch={false} className="transition-colors hover:text-lime">
+            Back to top <span aria-hidden="true">↑</span>
+          </Link>
+        </div>
+      </Container>
     </footer>
   );
 }

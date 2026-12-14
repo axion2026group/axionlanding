@@ -26,7 +26,7 @@ export function Hero() {
                 aria-hidden="true"
                 className="inline-block h-2 w-2 rounded-full border border-foreground bg-lime shadow-[0_0_0_4px_rgba(217,255,67,0.25)]"
               />
-              AI-native company · Hong Kong
+              AI-native company · Est. 2026
             </p>
 
             <h1
@@ -87,7 +87,7 @@ export function Hero() {
               <div className="signal-head">
                 <span>AXION / SIGNAL 001</span>
                 <span className="signal-status">
-                  <i /> HONG KONG
+                  <i /> EST. 2026
                 </span>
               </div>
 

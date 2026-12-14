@@ -130,15 +130,14 @@ export type CompanyFact = {
 export const COMPANY_FACTS: CompanyFact[] = [
   { label: "Legal name", value: "Axion Group Limited", wide: true },
   { label: "Legal form", value: "Limited company" },
-  { label: "Jurisdiction", value: "Hong Kong SAR" },
   { label: "Status", value: "Body corporate" },
   { label: "Incorporated", value: "4 December 2026" },
-  { label: "Company number", value: "81878424", mono: true, wide: true },
+  { label: "Company number", value: "81878424", mono: true },
   { label: "Business Registration No.", value: "81878424-000-12-26-6", mono: true, wide: true },
   { label: "Business registration valid", value: "4 December 2026 – 3 December 2027", wide: true },
   {
     label: "Registered office",
-    value: "Unit 903, 9/F, Cameron Comm Centre,\n458–468 Hennessy Road, Causeway Bay,\nHong Kong",
+    value: "Unit 903, 9/F, Cameron Comm Centre,\n458–468 Hennessy Road, Causeway Bay",
     wide: true,
   },
 ];
@@ -146,7 +145,6 @@ export const COMPANY_FACTS: CompanyFact[] = [
 export const ADDRESS_LINES = [
   "Unit 903, 9/F, Cameron Comm Centre",
   "458–468 Hennessy Road, Causeway Bay",
-  "Hong Kong",
 ] as const;
 
 export const PRIVACY_PARAGRAPHS = [
