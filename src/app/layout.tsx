@@ -57,7 +57,7 @@ const plexMono = localFont({
 
 const title = "Axion Group Limited — Applied AI, made practical";
 const description =
-  "Axion Group Limited is a Hong Kong-registered AI company helping ambitious teams turn artificial intelligence into practical strategy, automation, data systems and products.";
+  "Axion Group Limited is an AI company in Hong Kong helping ambitious teams turn artificial intelligence into practical strategy, automation, data systems and products.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),

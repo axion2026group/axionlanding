@@ -85,7 +85,7 @@ export function SiteFooter() {
 
         <div className="flex flex-wrap justify-between gap-x-7 gap-y-2.5 border-t border-paper/10 py-[18px] font-mono text-[0.58rem] leading-[1.7] tracking-[0.025em] text-paper/60">
           <span>© 2026 Axion Group Limited. All rights reserved.</span>
-          <span>Registered in Hong Kong · Company No. 81878424</span>
+          <span>Hong Kong · Company No. 81878424</span>
           <Link href="/#top" prefetch={false} className="transition-colors hover:text-lime">
             Back to top <span aria-hidden="true">↑</span>
           </Link>
